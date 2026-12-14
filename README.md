@@ -10,5 +10,7 @@ This is a simple project to learn GitHub basics.
 
  - Instructions for beginners.
  - Easy-to-follow examples.
+ - Create new branch for your feature.
+ - Submit a Pull Request with your changes.
 
 

@@ -14,3 +14,9 @@ This is a simple project to learn GitHub basics.
  - Submit a Pull Request with your changes.
 
 
+## New Tools
+
+ - Making new changes on purpose
+ - Changes made in the new branch feature-update
+
+
